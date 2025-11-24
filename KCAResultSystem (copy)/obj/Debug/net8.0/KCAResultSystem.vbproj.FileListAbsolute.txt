@@ -1,0 +1,14 @@
+/home/paul/PROJECTS/KCAResultSystem/bin/Debug/net8.0/KCAResultSystem
+/home/paul/PROJECTS/KCAResultSystem/bin/Debug/net8.0/KCAResultSystem.deps.json
+/home/paul/PROJECTS/KCAResultSystem/bin/Debug/net8.0/KCAResultSystem.runtimeconfig.json
+/home/paul/PROJECTS/KCAResultSystem/bin/Debug/net8.0/KCAResultSystem.dll
+/home/paul/PROJECTS/KCAResultSystem/bin/Debug/net8.0/KCAResultSystem.pdb
+/home/paul/PROJECTS/KCAResultSystem/obj/Debug/net8.0/KCAResultSystem.GeneratedMSBuildEditorConfig.editorconfig
+/home/paul/PROJECTS/KCAResultSystem/obj/Debug/net8.0/KCAResultSystem.AssemblyInfoInputs.cache
+/home/paul/PROJECTS/KCAResultSystem/obj/Debug/net8.0/KCAResultSystem.AssemblyInfo.vb
+/home/paul/PROJECTS/KCAResultSystem/obj/Debug/net8.0/KCAResultSystem.vbproj.CoreCompileInputs.cache
+/home/paul/PROJECTS/KCAResultSystem/obj/Debug/net8.0/KCAResultSystem.dll
+/home/paul/PROJECTS/KCAResultSystem/obj/Debug/net8.0/refint/KCAResultSystem.dll
+/home/paul/PROJECTS/KCAResultSystem/obj/Debug/net8.0/KCAResultSystem.pdb
+/home/paul/PROJECTS/KCAResultSystem/obj/Debug/net8.0/KCAResultSystem.genruntimeconfig.cache
+/home/paul/PROJECTS/KCAResultSystem/obj/Debug/net8.0/ref/KCAResultSystem.dll

@@ -1,0 +1,14 @@
+/home/paul/PROJECTS/grade_checker/bin/Debug/net8.0/grade_checker
+/home/paul/PROJECTS/grade_checker/bin/Debug/net8.0/grade_checker.deps.json
+/home/paul/PROJECTS/grade_checker/bin/Debug/net8.0/grade_checker.runtimeconfig.json
+/home/paul/PROJECTS/grade_checker/bin/Debug/net8.0/grade_checker.dll
+/home/paul/PROJECTS/grade_checker/bin/Debug/net8.0/grade_checker.pdb
+/home/paul/PROJECTS/grade_checker/obj/Debug/net8.0/grade_checker.GeneratedMSBuildEditorConfig.editorconfig
+/home/paul/PROJECTS/grade_checker/obj/Debug/net8.0/grade_checker.AssemblyInfoInputs.cache
+/home/paul/PROJECTS/grade_checker/obj/Debug/net8.0/grade_checker.AssemblyInfo.vb
+/home/paul/PROJECTS/grade_checker/obj/Debug/net8.0/grade_checker.vbproj.CoreCompileInputs.cache
+/home/paul/PROJECTS/grade_checker/obj/Debug/net8.0/grade_checker.dll
+/home/paul/PROJECTS/grade_checker/obj/Debug/net8.0/refint/grade_checker.dll
+/home/paul/PROJECTS/grade_checker/obj/Debug/net8.0/grade_checker.pdb
+/home/paul/PROJECTS/grade_checker/obj/Debug/net8.0/grade_checker.genruntimeconfig.cache
+/home/paul/PROJECTS/grade_checker/obj/Debug/net8.0/ref/grade_checker.dll

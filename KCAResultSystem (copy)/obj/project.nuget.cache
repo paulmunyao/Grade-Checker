@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "sqMVIayjpTkDIVc3IxecIyNnEc2/MYfORAbJ2urYBQyerog4Qww4rWs3Hgvy+bys5qXcZ4LDtcw4UlPwsU6JbA==",
+  "success": true,
+  "projectFilePath": "/home/paul/PROJECTS/KCAResultSystem/KCAResultSystem.vbproj",
+  "expectedPackageFiles": [
+    "/home/paul/.nuget/packages/system.data.sqlite/2.0.2/system.data.sqlite.2.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
